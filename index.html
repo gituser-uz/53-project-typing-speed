@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Typing Speed Test</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>⌨️ Typing Speed Test</h1>
+
+    <p id="text">
+      JavaScript frontend developer bo‘lish uchun ko‘p mashq qilish kerak
+    </p>
+
+    <textarea id="input" placeholder="Typingni boshlang..."></textarea>
+
+    <div class="info">
+      <span>⏱ Time: <b id="time">60</b>s</span>
+      <span>⚡ WPM: <b id="wpm">0</b></span>
+      <span>❌ Errors: <b id="errors">0</b></span>
+    </div>
+
+    <button onclick="restart()">Restart</button>
+  </div>
+
+  <script src="./main.js"></script>
+</body>
+</html>
